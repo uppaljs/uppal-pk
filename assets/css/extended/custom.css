@@ -1,0 +1,24 @@
+/* Pakistan Green Theme - Light Mode Only */
+
+/* Light mode green accents */
+body:not(.dark) a:not(#moon):not(#sun):not(.logo) {
+    color: #01411C;
+}
+
+body:not(.dark) a:not(#moon):not(#sun):not(.logo):hover {
+    color: #115740;
+}
+
+body:not(.dark) .first-entry .entry-header h1 {
+    color: #01411C;
+}
+
+body:not(.dark) .post-entry:hover h2 {
+    color: #01411C;
+}
+
+/* Selection highlight - both modes */
+::selection {
+    background: #01411C;
+    color: white;
+}

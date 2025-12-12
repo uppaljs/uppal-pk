@@ -1,0 +1,22 @@
+baseURL = 'https://uppal.pk/'
+languageCode = 'en-us'
+title = 'uppal.pk'
+theme = 'PaperMod'
+
+[params]
+  description = "The Uppal Family from Multan, Pakistan"
+  author = "Uppal Family"
+
+  [params.homeInfoParams]
+    Title = "🇵🇰 uppal.pk"
+    Content = "Multan, Pakistan"
+
+  [params.socialIcons]
+    # Add social links here later if needed
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = "/"
+    weight = 10
